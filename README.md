@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
+NAME : SAMIKSHA
 DEPT: 
 BRANCH: 
