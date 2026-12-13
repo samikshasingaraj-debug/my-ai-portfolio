@@ -1,6 +1,6 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Samiksha
 **Course:** Generative AI 
 **Batch / Year:** 
 
